@@ -1,0 +1,18 @@
+application:
+  REDMetrics:
+    enabled: true
+  prometheusScrape:
+    enabled: false
+cluster:
+  name: observe-agent-monitored-cluster
+node:
+  containers:
+    logs:
+      enabled: true
+  forwarder:
+    enabled: true
+    metrics:
+      outputFormat: otel
+observe:
+  collectionEndpoint:
+    value: https://197562595421.collect.observeinc.com/
